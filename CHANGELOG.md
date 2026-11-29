@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-26)
+## Unreleased (2026-11-29)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#16783](https://github.com/stdlib-js/stdlib/issues/16783)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`e5d18df`](https://github.com/stdlib-js/stdlib/commit/e5d18dff3b18cf5cd496aaf9535eababf5d8bf36) - **chore:** fix EditorConfig lint errors [(#16785)](https://github.com/stdlib-js/stdlib/pull/16785) _(by Deepanshu-Mehta)_
 -   [`39c4de7`](https://github.com/stdlib-js/stdlib/commit/39c4de75a25292c00909cda17a7cb055113e608e) - **bench:** refactor to use string interpolation in `math/base/special` [(#11390)](https://github.com/stdlib-js/stdlib/pull/11390) _(by Karan Anand)_
 
 </details>
@@ -24,8 +37,9 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   Deepanshu-Mehta
 -   Karan Anand
 
 </section>
